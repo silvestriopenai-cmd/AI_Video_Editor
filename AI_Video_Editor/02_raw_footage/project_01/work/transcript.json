@@ -1,0 +1,824 @@
+{
+  "project": "project_01",
+  "source": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\02_raw_footage\\project_01\\a_roll_cfr.mp4",
+  "language": "it",
+  "language_probability": 1.0,
+  "duration": 25.685,
+  "word_count": 65,
+  "words": [
+    {
+      "word": "ci",
+      "start": 0.37,
+      "end": 0.83,
+      "probability": 0.371
+    },
+    {
+      "word": "sono",
+      "start": 0.83,
+      "end": 1.03,
+      "probability": 0.996
+    },
+    {
+      "word": "cinque",
+      "start": 1.03,
+      "end": 1.51,
+      "probability": 0.69
+    },
+    {
+      "word": "gatti",
+      "start": 1.51,
+      "end": 1.93,
+      "probability": 0.838
+    },
+    {
+      "word": "dentro",
+      "start": 1.93,
+      "end": 2.79,
+      "probability": 0.6
+    },
+    {
+      "word": "cinque",
+      "start": 2.79,
+      "end": 3.61,
+      "probability": 0.803
+    },
+    {
+      "word": "topi",
+      "start": 3.61,
+      "end": 4.63,
+      "probability": 0.78
+    },
+    {
+      "word": "e",
+      "start": 4.63,
+      "end": 4.77,
+      "probability": 0.908
+    },
+    {
+      "word": "se",
+      "start": 4.77,
+      "end": 4.89,
+      "probability": 0.988
+    },
+    {
+      "word": "ci",
+      "start": 4.89,
+      "end": 5.11,
+      "probability": 0.996
+    },
+    {
+      "word": "vediamo",
+      "start": 5.11,
+      "end": 5.51,
+      "probability": 0.997
+    },
+    {
+      "word": "tutti",
+      "start": 5.51,
+      "end": 5.71,
+      "probability": 0.693
+    },
+    {
+      "word": "e",
+      "start": 5.71,
+      "end": 5.97,
+      "probability": 0.854
+    },
+    {
+      "word": "cinque",
+      "start": 5.97,
+      "end": 6.61,
+      "probability": 0.934
+    },
+    {
+      "word": "i",
+      "start": 6.61,
+      "end": 6.85,
+      "probability": 0.655
+    },
+    {
+      "word": "cinque",
+      "start": 6.85,
+      "end": 7.23,
+      "probability": 0.941
+    },
+    {
+      "word": "gatti",
+      "start": 7.23,
+      "end": 7.67,
+      "probability": 0.98
+    },
+    {
+      "word": "dicono",
+      "start": 7.67,
+      "end": 8.51,
+      "probability": 0.814
+    },
+    {
+      "word": "di",
+      "start": 8.51,
+      "end": 8.67,
+      "probability": 0.996
+    },
+    {
+      "word": "essere",
+      "start": 8.67,
+      "end": 8.97,
+      "probability": 0.996
+    },
+    {
+      "word": "cinque",
+      "start": 8.97,
+      "end": 9.35,
+      "probability": 0.958
+    },
+    {
+      "word": "topi",
+      "start": 9.35,
+      "end": 9.97,
+      "probability": 0.981
+    },
+    {
+      "word": "e",
+      "start": 9.97,
+      "end": 10.07,
+      "probability": 0.301
+    },
+    {
+      "word": "una",
+      "start": 10.07,
+      "end": 10.23,
+      "probability": 0.924
+    },
+    {
+      "word": "cosa",
+      "start": 10.23,
+      "end": 10.55,
+      "probability": 0.997
+    },
+    {
+      "word": "assurda",
+      "start": 10.55,
+      "end": 11.41,
+      "probability": 0.993
+    },
+    {
+      "word": "è",
+      "start": 11.41,
+      "end": 12.05,
+      "probability": 0.553
+    },
+    {
+      "word": "che",
+      "start": 12.05,
+      "end": 12.15,
+      "probability": 0.986
+    },
+    {
+      "word": "cazzo",
+      "start": 12.15,
+      "end": 13.01,
+      "probability": 0.96
+    },
+    {
+      "word": "ci",
+      "start": 13.01,
+      "end": 13.29,
+      "probability": 0.735
+    },
+    {
+      "word": "siamo",
+      "start": 13.29,
+      "end": 13.59,
+      "probability": 0.991
+    },
+    {
+      "word": "o",
+      "start": 13.59,
+      "end": 13.83,
+      "probability": 0.965
+    },
+    {
+      "word": "non",
+      "start": 13.83,
+      "end": 13.95,
+      "probability": 0.994
+    },
+    {
+      "word": "ci",
+      "start": 13.95,
+      "end": 14.09,
+      "probability": 0.992
+    },
+    {
+      "word": "siamo",
+      "start": 14.09,
+      "end": 14.41,
+      "probability": 0.987
+    },
+    {
+      "word": "non",
+      "start": 14.41,
+      "end": 14.73,
+      "probability": 0.812
+    },
+    {
+      "word": "ci",
+      "start": 14.73,
+      "end": 14.91,
+      "probability": 0.99
+    },
+    {
+      "word": "siamo",
+      "start": 14.91,
+      "end": 15.25,
+      "probability": 0.986
+    },
+    {
+      "word": "o",
+      "start": 15.25,
+      "end": 15.59,
+      "probability": 0.906
+    },
+    {
+      "word": "ci",
+      "start": 15.59,
+      "end": 15.71,
+      "probability": 0.982
+    },
+    {
+      "word": "siamo",
+      "start": 15.71,
+      "end": 16.07,
+      "probability": 0.994
+    },
+    {
+      "word": "e",
+      "start": 16.07,
+      "end": 16.41,
+      "probability": 0.951
+    },
+    {
+      "word": "se",
+      "start": 16.41,
+      "end": 16.53,
+      "probability": 0.996
+    },
+    {
+      "word": "ci",
+      "start": 16.53,
+      "end": 16.67,
+      "probability": 0.995
+    },
+    {
+      "word": "siamo",
+      "start": 16.67,
+      "end": 17.01,
+      "probability": 0.986
+    },
+    {
+      "word": "dove",
+      "start": 17.01,
+      "end": 17.55,
+      "probability": 0.775
+    },
+    {
+      "word": "stiamo",
+      "start": 17.55,
+      "end": 18.03,
+      "probability": 0.965
+    },
+    {
+      "word": "se",
+      "start": 18.03,
+      "end": 19.53,
+      "probability": 0.664
+    },
+    {
+      "word": "ce",
+      "start": 19.53,
+      "end": 19.73,
+      "probability": 0.603
+    },
+    {
+      "word": "ne",
+      "start": 19.73,
+      "end": 19.87,
+      "probability": 0.909
+    },
+    {
+      "word": "dobbiamo",
+      "start": 19.87,
+      "end": 20.13,
+      "probability": 0.965
+    },
+    {
+      "word": "andare",
+      "start": 20.13,
+      "end": 20.39,
+      "probability": 0.979
+    },
+    {
+      "word": "andiamo",
+      "start": 20.39,
+      "end": 20.87,
+      "probability": 0.937
+    },
+    {
+      "word": "ce",
+      "start": 20.87,
+      "end": 21.01,
+      "probability": 0.741
+    },
+    {
+      "word": "ne",
+      "start": 21.01,
+      "end": 21.11,
+      "probability": 0.946
+    },
+    {
+      "word": "se",
+      "start": 21.11,
+      "end": 21.33,
+      "probability": 0.539
+    },
+    {
+      "word": "non",
+      "start": 21.33,
+      "end": 21.59,
+      "probability": 0.938
+    },
+    {
+      "word": "ci",
+      "start": 21.59,
+      "end": 21.81,
+      "probability": 0.507
+    },
+    {
+      "word": "ne",
+      "start": 21.81,
+      "end": 21.93,
+      "probability": 0.255
+    },
+    {
+      "word": "dobbiamo",
+      "start": 21.93,
+      "end": 22.13,
+      "probability": 0.969
+    },
+    {
+      "word": "andare",
+      "start": 22.13,
+      "end": 22.43,
+      "probability": 0.981
+    },
+    {
+      "word": "non",
+      "start": 22.43,
+      "end": 22.61,
+      "probability": 0.938
+    },
+    {
+      "word": "ce",
+      "start": 22.61,
+      "end": 22.75,
+      "probability": 0.679
+    },
+    {
+      "word": "ne",
+      "start": 22.75,
+      "end": 22.83,
+      "probability": 0.534
+    },
+    {
+      "word": "andiamo",
+      "start": 22.83,
+      "end": 23.17,
+      "probability": 0.985
+    }
+  ],
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.37,
+      "end": 7.23,
+      "text": "ci sono cinque gatti dentro cinque topi e se ci vediamo tutti e cinque i cinque",
+      "words": [
+        {
+          "word": "ci",
+          "start": 0.37,
+          "end": 0.83,
+          "probability": 0.371
+        },
+        {
+          "word": "sono",
+          "start": 0.83,
+          "end": 1.03,
+          "probability": 0.996
+        },
+        {
+          "word": "cinque",
+          "start": 1.03,
+          "end": 1.51,
+          "probability": 0.69
+        },
+        {
+          "word": "gatti",
+          "start": 1.51,
+          "end": 1.93,
+          "probability": 0.838
+        },
+        {
+          "word": "dentro",
+          "start": 1.93,
+          "end": 2.79,
+          "probability": 0.6
+        },
+        {
+          "word": "cinque",
+          "start": 2.79,
+          "end": 3.61,
+          "probability": 0.803
+        },
+        {
+          "word": "topi",
+          "start": 3.61,
+          "end": 4.63,
+          "probability": 0.78
+        },
+        {
+          "word": "e",
+          "start": 4.63,
+          "end": 4.77,
+          "probability": 0.908
+        },
+        {
+          "word": "se",
+          "start": 4.77,
+          "end": 4.89,
+          "probability": 0.988
+        },
+        {
+          "word": "ci",
+          "start": 4.89,
+          "end": 5.11,
+          "probability": 0.996
+        },
+        {
+          "word": "vediamo",
+          "start": 5.11,
+          "end": 5.51,
+          "probability": 0.997
+        },
+        {
+          "word": "tutti",
+          "start": 5.51,
+          "end": 5.71,
+          "probability": 0.693
+        },
+        {
+          "word": "e",
+          "start": 5.71,
+          "end": 5.97,
+          "probability": 0.854
+        },
+        {
+          "word": "cinque",
+          "start": 5.97,
+          "end": 6.61,
+          "probability": 0.934
+        },
+        {
+          "word": "i",
+          "start": 6.61,
+          "end": 6.85,
+          "probability": 0.655
+        },
+        {
+          "word": "cinque",
+          "start": 6.85,
+          "end": 7.23,
+          "probability": 0.941
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.23,
+      "end": 13.83,
+      "text": "gatti dicono di essere cinque topi e una cosa assurda è che cazzo ci siamo o",
+      "words": [
+        {
+          "word": "gatti",
+          "start": 7.23,
+          "end": 7.67,
+          "probability": 0.98
+        },
+        {
+          "word": "dicono",
+          "start": 7.67,
+          "end": 8.51,
+          "probability": 0.814
+        },
+        {
+          "word": "di",
+          "start": 8.51,
+          "end": 8.67,
+          "probability": 0.996
+        },
+        {
+          "word": "essere",
+          "start": 8.67,
+          "end": 8.97,
+          "probability": 0.996
+        },
+        {
+          "word": "cinque",
+          "start": 8.97,
+          "end": 9.35,
+          "probability": 0.958
+        },
+        {
+          "word": "topi",
+          "start": 9.35,
+          "end": 9.97,
+          "probability": 0.981
+        },
+        {
+          "word": "e",
+          "start": 9.97,
+          "end": 10.07,
+          "probability": 0.301
+        },
+        {
+          "word": "una",
+          "start": 10.07,
+          "end": 10.23,
+          "probability": 0.924
+        },
+        {
+          "word": "cosa",
+          "start": 10.23,
+          "end": 10.55,
+          "probability": 0.997
+        },
+        {
+          "word": "assurda",
+          "start": 10.55,
+          "end": 11.41,
+          "probability": 0.993
+        },
+        {
+          "word": "è",
+          "start": 11.41,
+          "end": 12.05,
+          "probability": 0.553
+        },
+        {
+          "word": "che",
+          "start": 12.05,
+          "end": 12.15,
+          "probability": 0.986
+        },
+        {
+          "word": "cazzo",
+          "start": 12.15,
+          "end": 13.01,
+          "probability": 0.96
+        },
+        {
+          "word": "ci",
+          "start": 13.01,
+          "end": 13.29,
+          "probability": 0.735
+        },
+        {
+          "word": "siamo",
+          "start": 13.29,
+          "end": 13.59,
+          "probability": 0.991
+        },
+        {
+          "word": "o",
+          "start": 13.59,
+          "end": 13.83,
+          "probability": 0.965
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 13.83,
+      "end": 20.13,
+      "text": "non ci siamo non ci siamo o ci siamo e se ci siamo dove stiamo se ce ne dobbiamo",
+      "words": [
+        {
+          "word": "non",
+          "start": 13.83,
+          "end": 13.95,
+          "probability": 0.994
+        },
+        {
+          "word": "ci",
+          "start": 13.95,
+          "end": 14.09,
+          "probability": 0.992
+        },
+        {
+          "word": "siamo",
+          "start": 14.09,
+          "end": 14.41,
+          "probability": 0.987
+        },
+        {
+          "word": "non",
+          "start": 14.41,
+          "end": 14.73,
+          "probability": 0.812
+        },
+        {
+          "word": "ci",
+          "start": 14.73,
+          "end": 14.91,
+          "probability": 0.99
+        },
+        {
+          "word": "siamo",
+          "start": 14.91,
+          "end": 15.25,
+          "probability": 0.986
+        },
+        {
+          "word": "o",
+          "start": 15.25,
+          "end": 15.59,
+          "probability": 0.906
+        },
+        {
+          "word": "ci",
+          "start": 15.59,
+          "end": 15.71,
+          "probability": 0.982
+        },
+        {
+          "word": "siamo",
+          "start": 15.71,
+          "end": 16.07,
+          "probability": 0.994
+        },
+        {
+          "word": "e",
+          "start": 16.07,
+          "end": 16.41,
+          "probability": 0.951
+        },
+        {
+          "word": "se",
+          "start": 16.41,
+          "end": 16.53,
+          "probability": 0.996
+        },
+        {
+          "word": "ci",
+          "start": 16.53,
+          "end": 16.67,
+          "probability": 0.995
+        },
+        {
+          "word": "siamo",
+          "start": 16.67,
+          "end": 17.01,
+          "probability": 0.986
+        },
+        {
+          "word": "dove",
+          "start": 17.01,
+          "end": 17.55,
+          "probability": 0.775
+        },
+        {
+          "word": "stiamo",
+          "start": 17.55,
+          "end": 18.03,
+          "probability": 0.965
+        },
+        {
+          "word": "se",
+          "start": 18.03,
+          "end": 19.53,
+          "probability": 0.664
+        },
+        {
+          "word": "ce",
+          "start": 19.53,
+          "end": 19.73,
+          "probability": 0.603
+        },
+        {
+          "word": "ne",
+          "start": 19.73,
+          "end": 19.87,
+          "probability": 0.909
+        },
+        {
+          "word": "dobbiamo",
+          "start": 19.87,
+          "end": 20.13,
+          "probability": 0.965
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 20.13,
+      "end": 23.17,
+      "text": "andare andiamo ce ne se non ci ne dobbiamo andare non ce ne andiamo",
+      "words": [
+        {
+          "word": "andare",
+          "start": 20.13,
+          "end": 20.39,
+          "probability": 0.979
+        },
+        {
+          "word": "andiamo",
+          "start": 20.39,
+          "end": 20.87,
+          "probability": 0.937
+        },
+        {
+          "word": "ce",
+          "start": 20.87,
+          "end": 21.01,
+          "probability": 0.741
+        },
+        {
+          "word": "ne",
+          "start": 21.01,
+          "end": 21.11,
+          "probability": 0.946
+        },
+        {
+          "word": "se",
+          "start": 21.11,
+          "end": 21.33,
+          "probability": 0.539
+        },
+        {
+          "word": "non",
+          "start": 21.33,
+          "end": 21.59,
+          "probability": 0.938
+        },
+        {
+          "word": "ci",
+          "start": 21.59,
+          "end": 21.81,
+          "probability": 0.507
+        },
+        {
+          "word": "ne",
+          "start": 21.81,
+          "end": 21.93,
+          "probability": 0.255
+        },
+        {
+          "word": "dobbiamo",
+          "start": 21.93,
+          "end": 22.13,
+          "probability": 0.969
+        },
+        {
+          "word": "andare",
+          "start": 22.13,
+          "end": 22.43,
+          "probability": 0.981
+        },
+        {
+          "word": "non",
+          "start": 22.43,
+          "end": 22.61,
+          "probability": 0.938
+        },
+        {
+          "word": "ce",
+          "start": 22.61,
+          "end": 22.75,
+          "probability": 0.679
+        },
+        {
+          "word": "ne",
+          "start": 22.75,
+          "end": 22.83,
+          "probability": 0.534
+        },
+        {
+          "word": "andiamo",
+          "start": 22.83,
+          "end": 23.17,
+          "probability": 0.985
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <title>Director Review — GO!RENT Natale 2026 (Blender 5.3 → MAGI-2)</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0b0e14; color: #f1f5f9; padding: 24px; }
+    .wrap { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 410px 1fr; gap: 24px; }
+    .card { background: #131924; border: 1px solid #263145; border-radius: 14px; padding: 18px; }
+    h1 { margin: 0 0 18px; font-size: 22px; display: flex; align-items: center; justify-content: space-between; max-width: 1180px; margin-left: auto; margin-right: auto; }
+    .badge-zero { background: #064e3b; border: 1px solid #10b981; color: #6ee7b7; font-size: 13px; padding: 5px 12px; border-radius: 999px; }
+    h2 { margin: 0 0 12px; font-size: 16px; color: #ff5c00; }
+    video { width: 100%; border-radius: 12px; background: #000; border: 1px solid #334155; }
+    .scene-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .scene-tabs button { margin-top: 0; background: #1e293b; border: 1px solid #475569; font-size: 12px; padding: 8px; }
+    .scene-tabs button.active { background: #ff5c00; border-color: #ffd166; color: #fff; }
+    .tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #1e293b; border: 1px solid #38bdf8; font-size: 12px; margin: 3px; }
+    .seg { border-top: 1px solid #263145; padding-top: 10px; margin-top: 10px; font-size: 13px; line-height: 1.45; }
+    label { display: block; font-size: 12px; color: #94a3b8; margin-top: 10px; }
+    input, select, button { width: 100%; margin-top: 4px; padding: 9px 10px; border-radius: 8px; border: 1px solid #334155; background: #0b0e14; color: #fff; box-sizing: border-box; }
+    button { background: #ff5c00; border-color: #ffd166; font-weight: 700; cursor: pointer; margin-top: 14px; }
+    #status { margin-top: 10px; font-size: 13px; color: #34d399; }
+    .legend { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; font-size: 11px; }
+    .dot { display: inline-flex; align-items: center; gap: 5px; background: #0b0e14; padding: 3px 8px; border-radius: 6px; border: 1px solid #263145; }
+    .sw { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  </style>
+</head>
+<body>
+  <h1>
+    <span>GO!RENT Natale 2026 — Regia Blockout 3D (Blender 5.3)</span>
+    <span class="badge-zero" id="creditBadge">0.0 Crediti Spesi (Modalità Blender Sicura)</span>
+  </h1>
+  <div class="wrap">
+    <div class="card">
+      <h2>Seleziona Scena / Chunk (9:16 @ 30fps)</h2>
+      <div class="scene-tabs">
+        <button id="btn_c1" class="active" onclick="setClip('chunk_01_gate_bari_6s.mp4', 'btn_c1')">Scena 1: Gate Bari (0-6s)</button>
+        <button id="btn_c2" onclick="setClip('chunk_02_monopoli_casa_10s.mp4', 'btn_c2')">Scena 2: Monopoli (6-16s)</button>
+        <button id="btn_c3" onclick="setClip('chunk_03_porto_hero_10s.mp4', 'btn_c3')">Scena 3: Porto Hero (16-26s)</button>
+        <button id="btn_full" onclick="setClip('blockout_full.mp4', 'btn_full')">Spot Intero (26s)</button>
+      </div>
+      <video id="blockoutVid" controls autoplay loop muted src="/files/gorent_natale_2026/blockouts/chunk_01_gate_bari_6s.mp4"></video>
+      <h2 style="margin-top:16px;">Render Finale MAGI-2 (1080×1920)</h2>
+      <video id="magiVid" controls autoplay loop src="/files/gorent_natale_2026/generations/final/chunk_01_gate_bari_final.mp4"></video>
+      <div class="legend">
+        <span class="dot"><i class="sw" style="background:#00E676"></i>Toyota Yaris Cross</span>
+        <span class="dot"><i class="sw" style="background:#FF5C00"></i>Staff GO!RENT</span>
+        <span class="dot"><i class="sw" style="background:#E63946"></i>Papà Lorenzo</span>
+        <span class="dot"><i class="sw" style="background:#38BDF8"></i>Mamma Giulia</span>
+        <span class="dot"><i class="sw" style="background:#F472B6"></i>Bimba (7a bionda)</span>
+        <span class="dot"><i class="sw" style="background:#A855F7"></i>Bimbo (piccolo moro)</span>
+        <span class="dot"><i class="sw" style="background:#FFCE70"></i>Regali / Pacco da giù</span>
+        <span class="dot"><i class="sw" style="background:#F4B961"></i>Luminarie Monopoli</span>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Manifest PRD Approvato &amp; Shot List (8 Shot / 900 Frame)</h2>
+      <div id="summary">Caricamento...</div>
+      <h2 style="margin-top:18px;">Assets (@tag)</h2>
+      <div id="assets"></div>
+      <h2 style="margin-top:18px;">3 Chunk Interi Pronti per Approvazione Scena-per-Scena</h2>
+      <div id="segments"></div>
+      <h2 style="margin-top:18px;">Shot List Blender (`bpy`)</h2>
+      <div id="shots"></div>
+    </div>
+  </div>
+  <script>
+    const PROJECT_ID = 'gorent_natale_2026';
+    function setClip(file, btnId) {
+      document.querySelectorAll('.scene-tabs button').forEach(b => b.classList.remove('active'));
+      document.getElementById(btnId).classList.add('active');
+      document.getElementById('blockoutVid').src = `/files/${PROJECT_ID}/blockouts/${file}?t=` + Date.now();
+    }
+    async function load() {
+      const res = await fetch('/api/project/' + PROJECT_ID);
+      const p = await res.json();
+      document.getElementById('summary').innerText =
+        `${p.title} | ${p.fps} FPS | Ratio: ${p.aspectRatio} | Payoff C: "Bentornato giù. Fuori dal gate c'è già GO!RENT."`;
+      document.getElementById('creditBadge').innerText =
+        `${p.totalCreditsSpent.toFixed(1)} Crediti Spesi (Modalità Blender Sicura)`;
+      document.getElementById('assets').innerHTML = p.assets
+        .map(a => `<span class="tag" style="border-color:${a.blenderColorHex || '#38bdf8'}">${a.tag} (${a.type})</span>`).join('');
+      document.getElementById('segments').innerHTML = p.segments
+        .map(s => `<div class="seg"><b>${s.segmentId}</b> — <b>${s.durationSec}s interi</b> — Stato: <b>${s.status}</b><br/>${s.chunks.map(c => `<span style="color:#94a3b8">[${c.startSec}-${c.endSec}s]</span> ${c.prompt}`).join('<br/>')}</div>`).join('');
+      if (p.shotlist && p.shotlist.shots) {
+        document.getElementById('shots').innerHTML = p.shotlist.shots
+          .map(s => `<div class="seg"><b>${s.id}</b> (frame <code>${s.start_frame}–${s.end_frame}</code> | lente <code>${s.lens_mm}mm</code> | move: <code>${s.camera_move}</code>)<br/>${s.action_description}</div>`).join('');
+      }
+    }
+    load();
+  </script>
+</body>
+</html>

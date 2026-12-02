@@ -1,0 +1,220 @@
+{
+  "projectId": "gorent_monopoli_v2",
+  "title": "GO!RENT Monopoli — Spot Natale (Blender + MAGI-2)",
+  "fps": 24,
+  "aspectRatio": "9:16",
+  "brief": "Spot pubblicitario cinematografico natalizio per GO!RENT Autonoleggio a Monopoli (gorentgo.it). Hook sul problema principale degli autonoleggi (1.500 euro bloccati e costi extra), poi guida da film sul lungomare e Porto Vecchio di Monopoli illuminato dalle luci di Natale, zero sorprese.",
+  "assets": [
+    {
+      "tag": "@porto_vecchio",
+      "type": "location",
+      "filePath": "c:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\02_raw_footage\\gorent_monopoli\\photos\\porto_vecchio.jpg",
+      "blenderColorHex": null,
+      "sourceGrayscale": null,
+      "approved": true
+    },
+    {
+      "tag": "@porto_antico",
+      "type": "location",
+      "filePath": "c:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\02_raw_footage\\gorent_monopoli\\photos\\porto_antico.jpg",
+      "blenderColorHex": null,
+      "sourceGrayscale": null,
+      "approved": true
+    },
+    {
+      "tag": "@porta_vecchia",
+      "type": "location",
+      "filePath": "c:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\02_raw_footage\\gorent_monopoli\\photos\\porta_vecchia.jpg",
+      "blenderColorHex": null,
+      "sourceGrayscale": null,
+      "approved": true
+    },
+    {
+      "tag": "@product",
+      "type": "product",
+      "filePath": "c:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\02_raw_footage\\gorent_monopoli\\photos\\porto_vecchio.jpg",
+      "blenderColorHex": "#00E676",
+      "sourceGrayscale": null,
+      "approved": true
+    },
+    {
+      "tag": "@protagonist",
+      "type": "character",
+      "filePath": "c:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\02_raw_footage\\gorent_monopoli\\photos\\porto_antico.jpg",
+      "blenderColorHex": "#E63946",
+      "sourceGrayscale": null,
+      "approved": true
+    }
+  ],
+  "shotlist": {
+    "projectId": "gorent_monopoli_v2",
+    "brief": "Spot pubblicitario cinematografico natalizio per GO!RENT Autonoleggio a Monopoli (gorentgo.it). Hook sul problema principale degli autonoleggi (1.500 euro bloccati e costi extra), poi guida da film sul lungomare e Porto Vecchio di Monopoli illuminato dalle luci di Natale, zero sorprese.",
+    "fps": 24,
+    "aspectRatio": "9:16",
+    "targetDurationSec": 16,
+    "shots": [
+      {
+        "id": "shot_01",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_sec": 4,
+        "camera_move": "static",
+        "lens_mm": 35,
+        "location_tag": "@porto_vecchio",
+        "character_tags": [
+          "@protagonist"
+        ],
+        "product_tags": [
+          "@product"
+        ],
+        "action_description": "Moody cinema opener: driver holding a wrapped Christmas gift looks stressed after seeing a car rental block notice on his phone at dusk near the stone archway, warm streetlights behind",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "shot_02",
+        "start_frame": 96,
+        "end_frame": 192,
+        "duration_sec": 4,
+        "camera_move": "drone_fly",
+        "lens_mm": 28,
+        "location_tag": "@porto_antico",
+        "character_tags": [],
+        "product_tags": [
+          "@product"
+        ],
+        "action_description": "Cinematic aerial drone sweep descending smoothly over Monopoli Porto Antico historic white walls and blue fishing boats with warm Christmas fairy lights glowing at golden twilight",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "shot_03",
+        "start_frame": 192,
+        "end_frame": 288,
+        "duration_sec": 4,
+        "camera_move": "orbit",
+        "lens_mm": 35,
+        "location_tag": "@porta_vecchia",
+        "character_tags": [
+          "@protagonist"
+        ],
+        "product_tags": [
+          "@product"
+        ],
+        "action_description": "Low tracking cinema shot around a sleek dark metallic compact SUV cruising smoothly along Monopoli coastal bastion promenade, warm golden reflections shimmering on the car paint",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "shot_04",
+        "start_frame": 288,
+        "end_frame": 384,
+        "duration_sec": 4,
+        "camera_move": "crane",
+        "lens_mm": 42,
+        "location_tag": "@porto_vecchio",
+        "character_tags": [
+          "@protagonist"
+        ],
+        "product_tags": [
+          "@product"
+        ],
+        "action_description": "Driver steps out smiling by Monopoli waterfront, catching the car keys effortlessly as camera cranes up over the glowing harbor at Christmas twilight",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segmentId": "seg_01",
+      "durationSec": 8,
+      "blockoutVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\seg_01_8s.mp4",
+      "chunks": [
+        {
+          "startSec": 0,
+          "endSec": 4,
+          "prompt": "35mm cinema scene in @porto_vecchio Monopoli at Christmas twilight: a stylish traveler holding a Christmas present checks his phone looking frustrated by a surprise deposit block, moody blue-gold dusk contrast."
+        },
+        {
+          "startSec": 4,
+          "endSec": 8,
+          "prompt": "Smooth cinematic drone shot swooping low over @porto_antico Monopoli white stone houses, blue fishing boats, and warm golden Christmas lights reflecting on dark calm harbor water toward @product sleek dark SUV."
+        }
+      ],
+      "status": "final_ready",
+      "draftVideoUrl": null,
+      "draftVideoPath": null,
+      "finalVideoUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHUbPyu58kgPmfDvGSeBGZdgiA/hf_20261127_183952_72de1baa-34e4-48a9-b418-6c8eb5af60f3.mp4",
+      "finalVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\generations\\final\\seg_01_final.mp4",
+      "estimatedCostCredits": 20.0,
+      "spentCostCredits": 20.0
+    },
+    {
+      "segmentId": "seg_02",
+      "durationSec": 8,
+      "blockoutVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\seg_02_8s.mp4",
+      "chunks": [
+        {
+          "startSec": 0,
+          "endSec": 4,
+          "prompt": "Dynamic low tracking car commercial shot along @porta_vecchia Monopoli ancient stone seafront bastions: @product sleek dark SUV gliding along the wet limestone road with golden Christmas streetlamp reflections."
+        },
+        {
+          "startSec": 4,
+          "endSec": 8,
+          "prompt": "Warm cinema finale at @porto_vecchio Monopoli harbor: happy traveler unlocks the car seamlessly by the waterfront, camera cranes slowly up framing Monopoli skyline and glowing festive lights, anamorphic bokeh."
+        }
+      ],
+      "status": "final_ready",
+      "draftVideoUrl": null,
+      "draftVideoPath": null,
+      "finalVideoUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHUbPyu58kgPmfDvGSeBGZdgiA/hf_20261127_184440_5483d663-7a53-4a92-9f00-a220b35d866c.mp4",
+      "finalVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\generations\\final\\seg_02_final.mp4",
+      "estimatedCostCredits": 20.0,
+      "spentCostCredits": 20.0
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov_hook",
+      "startSec": 0.4,
+      "durationSec": 3.4,
+      "kind": "hook_alert",
+      "headline": "1.500€ BLOCCATI?",
+      "subline": "A Natale nessuna sorpresa.",
+      "accentColor": "#E6242E"
+    },
+    {
+      "id": "ov_loc",
+      "startSec": 4.4,
+      "durationSec": 3.2,
+      "kind": "location_tag",
+      "headline": "MONOPOLI • PORTO VECCHIO",
+      "subline": "Ritiro rapido, zero costi nascosti",
+      "accentColor": "#FFCE70"
+    },
+    {
+      "id": "ov_benefits",
+      "startSec": 8.5,
+      "durationSec": 3.4,
+      "kind": "benefit_pills",
+      "headline": "PREZZO CHIARO • ANCHE 1 GIORNO",
+      "subline": "Auto & Scooter • Assistenza diretta in sede",
+      "accentColor": "#34D399"
+    },
+    {
+      "id": "ov_cta",
+      "startSec": 12.2,
+      "durationSec": 3.8,
+      "kind": "cta_card",
+      "headline": "GO!RENT MONOPOLI",
+      "subline": "gorentgo.it  •  Via Europa Libera 15/F  •  WA 340 1849414",
+      "accentColor": "#E6242E"
+    }
+  ],
+  "audioStems": {
+    "vocalsPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\audio_stems\\seg_02\\vocals.wav",
+    "sfxPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\audio_stems\\seg_02\\sfx.wav",
+    "musicPath": null,
+    "strippedAiMusic": true
+  },
+  "totalCreditsSpent": 40.0,
+  "metadata": {}
+}

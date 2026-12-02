@@ -1,0 +1,62 @@
+# Secrets & Environment
+.env
+**/.env
+
+# Logs
+*.log
+build.log
+
+# Node / Remotion
+node_modules/
+**/node_modules/
+.remotion/
+dist/
+out/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Heavy Media & Generated Renders (Raw footage, exports, frames, 3D caches)
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.aac
+*.flac
+*.ogg
+*.blend
+*.blend1
+*.exr
+*.hdr
+*.fbx
+*.glb
+*.gltf
+
+# Generated Frame & QA Directories
+AI_Video_Editor/01_references/extracted_frames/
+AI_Video_Editor/04_storyboards/*_qa/
+AI_Video_Editor/04_storyboards/gorent_blender/
+AI_Video_Editor/04_storyboards/gorent_qa/
+AI_Video_Editor/04_storyboards/tuku_qa/
+
+# Project Media Outputs (keep project.json & shotlist.json tracked)
+AI_Video_Editor/projects/*/assets/
+AI_Video_Editor/projects/*/audio_stems/
+AI_Video_Editor/projects/*/blockouts/
+AI_Video_Editor/projects/*/generations/
+AI_Video_Editor/remotion_studio/public/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,322 @@
+{
+  "project": "project_01",
+  "duration": 20.736,
+  "word_count": 63,
+  "words": [
+    {
+      "word": "Ci",
+      "start": 0.0,
+      "end": 0.42
+    },
+    {
+      "word": "sono",
+      "start": 0.42,
+      "end": 0.64
+    },
+    {
+      "word": "cinque",
+      "start": 0.64,
+      "end": 1.12
+    },
+    {
+      "word": "gatti,",
+      "start": 1.12,
+      "end": 1.56
+    },
+    {
+      "word": "dentro",
+      "start": 1.76,
+      "end": 2.32
+    },
+    {
+      "word": "cinque",
+      "start": 2.32,
+      "end": 3.02
+    },
+    {
+      "word": "topi",
+      "start": 3.02,
+      "end": 3.6
+    },
+    {
+      "word": "e",
+      "start": 3.6,
+      "end": 3.8
+    },
+    {
+      "word": "se",
+      "start": 3.8,
+      "end": 3.92
+    },
+    {
+      "word": "ci",
+      "start": 3.92,
+      "end": 4.14
+    },
+    {
+      "word": "vediamo",
+      "start": 4.14,
+      "end": 4.54
+    },
+    {
+      "word": "tutti",
+      "start": 4.54,
+      "end": 4.76
+    },
+    {
+      "word": "e",
+      "start": 4.76,
+      "end": 4.98
+    },
+    {
+      "word": "cinque,",
+      "start": 4.98,
+      "end": 5.68
+    },
+    {
+      "word": "i",
+      "start": 5.78,
+      "end": 5.9
+    },
+    {
+      "word": "cinque",
+      "start": 5.9,
+      "end": 6.26
+    },
+    {
+      "word": "gatti",
+      "start": 6.26,
+      "end": 6.7
+    },
+    {
+      "word": "dicono",
+      "start": 6.7,
+      "end": 7.56
+    },
+    {
+      "word": "di",
+      "start": 7.56,
+      "end": 7.72
+    },
+    {
+      "word": "essere",
+      "start": 7.72,
+      "end": 8.0
+    },
+    {
+      "word": "cinque",
+      "start": 8.0,
+      "end": 8.38
+    },
+    {
+      "word": "topi",
+      "start": 8.38,
+      "end": 8.98
+    },
+    {
+      "word": "e",
+      "start": 8.98,
+      "end": 9.1
+    },
+    {
+      "word": "una",
+      "start": 9.1,
+      "end": 9.26
+    },
+    {
+      "word": "cosa",
+      "start": 9.26,
+      "end": 9.58
+    },
+    {
+      "word": "assurda",
+      "start": 9.58,
+      "end": 10.34
+    },
+    {
+      "word": "è",
+      "start": 10.34,
+      "end": 10.68
+    },
+    {
+      "word": "che",
+      "start": 10.68,
+      "end": 10.76
+    },
+    {
+      "word": "cazzo?",
+      "start": 10.76,
+      "end": 11.34
+    },
+    {
+      "word": "Ci",
+      "start": 11.5,
+      "end": 11.58
+    },
+    {
+      "word": "siamo",
+      "start": 11.58,
+      "end": 11.88
+    },
+    {
+      "word": "o",
+      "start": 11.88,
+      "end": 12.12
+    },
+    {
+      "word": "non",
+      "start": 12.12,
+      "end": 12.24
+    },
+    {
+      "word": "ci",
+      "start": 12.24,
+      "end": 12.4
+    },
+    {
+      "word": "siamo?",
+      "start": 12.4,
+      "end": 12.72
+    },
+    {
+      "word": "Non",
+      "start": 12.94,
+      "end": 13.02
+    },
+    {
+      "word": "ci",
+      "start": 13.02,
+      "end": 13.2
+    },
+    {
+      "word": "siamo",
+      "start": 13.2,
+      "end": 13.54
+    },
+    {
+      "word": "o",
+      "start": 13.54,
+      "end": 13.86
+    },
+    {
+      "word": "ci",
+      "start": 13.86,
+      "end": 14.0
+    },
+    {
+      "word": "siamo?",
+      "start": 14.0,
+      "end": 14.34
+    },
+    {
+      "word": "E",
+      "start": 14.62,
+      "end": 14.72
+    },
+    {
+      "word": "se",
+      "start": 14.72,
+      "end": 14.82
+    },
+    {
+      "word": "ci",
+      "start": 14.82,
+      "end": 14.98
+    },
+    {
+      "word": "siamo?",
+      "start": 14.98,
+      "end": 15.3
+    },
+    {
+      "word": "Dove",
+      "start": 15.72,
+      "end": 15.92
+    },
+    {
+      "word": "stiamo?",
+      "start": 15.92,
+      "end": 16.3
+    },
+    {
+      "word": "Se",
+      "start": 16.74,
+      "end": 16.84
+    },
+    {
+      "word": "ce",
+      "start": 16.84,
+      "end": 17.0
+    },
+    {
+      "word": "ne",
+      "start": 17.0,
+      "end": 17.14
+    },
+    {
+      "word": "dobbiamo",
+      "start": 17.14,
+      "end": 17.42
+    },
+    {
+      "word": "andare",
+      "start": 17.42,
+      "end": 17.7
+    },
+    {
+      "word": "andiamo,",
+      "start": 17.7,
+      "end": 18.16
+    },
+    {
+      "word": "se",
+      "start": 18.28,
+      "end": 18.34
+    },
+    {
+      "word": "non",
+      "start": 18.34,
+      "end": 18.86
+    },
+    {
+      "word": "ce",
+      "start": 18.86,
+      "end": 19.08
+    },
+    {
+      "word": "ne",
+      "start": 19.08,
+      "end": 19.22
+    },
+    {
+      "word": "dobbiamo",
+      "start": 19.22,
+      "end": 19.42
+    },
+    {
+      "word": "andare,",
+      "start": 19.42,
+      "end": 19.72
+    },
+    {
+      "word": "non",
+      "start": 19.8,
+      "end": 19.9
+    },
+    {
+      "word": "ce",
+      "start": 19.9,
+      "end": 20.04
+    },
+    {
+      "word": "ne",
+      "start": 20.04,
+      "end": 20.1
+    },
+    {
+      "word": "andiamo!",
+      "start": 20.1,
+      "end": 20.46
+    }
+  ]
+}

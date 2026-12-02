@@ -1,0 +1,39 @@
+{
+  "project": "project_01",
+  "original_duration": 25.7,
+  "cleaned_duration": 22.428,
+  "keep_segments": [
+    {
+      "start": 0.0,
+      "end": 0.08
+    },
+    {
+      "start": 0.393,
+      "end": 2.176
+    },
+    {
+      "start": 2.37,
+      "end": 4.215
+    },
+    {
+      "start": 4.609,
+      "end": 11.48
+    },
+    {
+      "start": 11.892,
+      "end": 12.764
+    },
+    {
+      "start": 13.086,
+      "end": 18.283
+    },
+    {
+      "start": 19.292,
+      "end": 23.422
+    },
+    {
+      "start": 24.05,
+      "end": 25.7
+    }
+  ]
+}

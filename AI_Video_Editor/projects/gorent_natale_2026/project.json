@@ -1,0 +1,392 @@
+{
+  "projectId": "gorent_natale_2026",
+  "title": "GO!RENT Natale 2026-27 — Toyota Yaris Cross Hybrid (30s Master)",
+  "fps": 30,
+  "aspectRatio": "9:16",
+  "brief": "Spot natalizio 9:16 approvato da PRD: Bentornato giù. Fuori dal gate c'è già GO!RENT. Zero crediti spesi in fase Blender blockout.",
+  "assets": [
+    {
+      "tag": "@hero_car",
+      "type": "product",
+      "filePath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\assets\\toyotayariscross.webp",
+      "blenderColorHex": "#00E676",
+      "sourceGrayscale": null,
+      "approved": true
+    },
+    {
+      "tag": "@protagonist",
+      "type": "character",
+      "filePath": "",
+      "blenderColorHex": "#E63946",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@partner",
+      "type": "character",
+      "filePath": "",
+      "blenderColorHex": "#38BDF8",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@gorent_agent",
+      "type": "character",
+      "filePath": "",
+      "blenderColorHex": "#FF5C00",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@parents",
+      "type": "character",
+      "filePath": "",
+      "blenderColorHex": "#C084FC",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@kid_girl",
+      "type": "character",
+      "filePath": "",
+      "blenderColorHex": "#F472B6",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@kid_boy",
+      "type": "character",
+      "filePath": "",
+      "blenderColorHex": "#A855F7",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@bari_terminal_desk",
+      "type": "location",
+      "filePath": "",
+      "blenderColorHex": "#CBD5E1",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@bari_gate_esterno",
+      "type": "location",
+      "filePath": "",
+      "blenderColorHex": "#475569",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@monopoli_luminarie",
+      "type": "location",
+      "filePath": "",
+      "blenderColorHex": "#EFE4D2",
+      "sourceGrayscale": null,
+      "approved": false
+    },
+    {
+      "tag": "@monopoli_porto_vecchio",
+      "type": "location",
+      "filePath": "",
+      "blenderColorHex": "#10253A",
+      "sourceGrayscale": null,
+      "approved": false
+    }
+  ],
+  "shotlist": {
+    "projectId": "gorent_natale_2026",
+    "brief": "Master A 30s (3 chunk interi da 10s per magi_2)",
+    "fps": 30,
+    "aspectRatio": "9:16",
+    "targetDurationSec": 26,
+    "shots": [
+      {
+        "id": "S1_coda_pos",
+        "start_frame": 0,
+        "end_frame": 53,
+        "duration_sec": 3,
+        "camera_move": "dolly",
+        "lens_mm": 24,
+        "location_tag": "@bari_terminal_desk",
+        "character_tags": [
+          "@protagonist",
+          "@partner"
+        ],
+        "product_tags": [],
+        "action_description": "Coda immobile al desk interno aeroporto Bari con luce fredda 6200K e POS rosso che blocca 1500 euro.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S2_gate_arrivi",
+        "start_frame": 54,
+        "end_frame": 89,
+        "duration_sec": 1,
+        "camera_move": "whip-pan",
+        "lens_mm": 22,
+        "location_tag": "@bari_gate_esterno",
+        "character_tags": [
+          "@protagonist",
+          "@partner"
+        ],
+        "product_tags": [
+          "@hero_car"
+        ],
+        "action_description": "Stacco rapido sulle porte scorrevoli di Bari Arrivi che si aprono verso l'esterno.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S3b_primo_piano_chiavi",
+        "start_frame": 90,
+        "end_frame": 149,
+        "duration_sec": 2,
+        "camera_move": "dolly",
+        "lens_mm": 45,
+        "location_tag": "@bari_gate_esterno",
+        "character_tags": [
+          "@protagonist",
+          "@gorent_agent"
+        ],
+        "product_tags": [],
+        "action_description": "CUT ESATTO A 3.0s — PRIMO PIANO sulle mani: le chiavi passano dalla mano dell'operatore GO!RENT a quella di Lorenzo.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S4_monopoli_luminarie",
+        "start_frame": 150,
+        "end_frame": 269,
+        "duration_sec": 4,
+        "camera_move": "dolly",
+        "lens_mm": 24,
+        "location_tag": "@monopoli_luminarie",
+        "character_tags": [
+          "@protagonist",
+          "@partner"
+        ],
+        "product_tags": [
+          "@hero_car"
+        ],
+        "action_description": "La Toyota Yaris Cross Hybrid scorre sul basolato lucido dei vicoli bianchi di Monopoli sotto gli archi di luminarie natalizie dorate.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S5_abbraccio_casa",
+        "start_frame": 270,
+        "end_frame": 374,
+        "duration_sec": 4,
+        "camera_move": "pan",
+        "lens_mm": 50,
+        "location_tag": "@monopoli_luminarie",
+        "character_tags": [
+          "@protagonist",
+          "@partner",
+          "@parents"
+        ],
+        "product_tags": [
+          "@hero_car"
+        ],
+        "action_description": "Arrivo sotto il portone illuminato a festa in pietra viva e abbraccio caloroso con i genitori.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S6_pacco_da_giu",
+        "start_frame": 375,
+        "end_frame": 449,
+        "duration_sec": 2,
+        "camera_move": "dolly",
+        "lens_mm": 35,
+        "location_tag": "@monopoli_luminarie",
+        "character_tags": [
+          "@protagonist"
+        ],
+        "product_tags": [
+          "@hero_car"
+        ],
+        "action_description": "Dettaglio del bagagliaio aperto della Yaris Cross dove entra il pacco da giù con latta d'olio pugliese, taralli e cartellate.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S7_hero_porto_vecchio",
+        "start_frame": 450,
+        "end_frame": 614,
+        "duration_sec": 6,
+        "camera_move": "orbit",
+        "lens_mm": 35,
+        "location_tag": "@monopoli_porto_vecchio",
+        "character_tags": [],
+        "product_tags": [
+          "@hero_car"
+        ],
+        "action_description": "Hero shot 3/4 basso della Toyota Yaris Cross Hybrid al Porto Vecchio di Monopoli all'ora blu con gozzi tradizionali e luminarie riflesse.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      },
+      {
+        "id": "S8_payoff_cta",
+        "start_frame": 615,
+        "end_frame": 749,
+        "duration_sec": 4,
+        "camera_move": "static",
+        "lens_mm": 35,
+        "location_tag": "@monopoli_porto_vecchio",
+        "character_tags": [],
+        "product_tags": [
+          "@hero_car"
+        ],
+        "action_description": "Inquadratura morbida finale su Porto Vecchio per Payoff C ufficiale: Bentornato giù. Fuori dal gate c'è già GO!RENT.",
+        "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "segmentId": "chunk_01_gate_bari",
+      "durationSec": 6,
+      "blockoutVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\blockouts\\chunk_01_gate_bari_6s.mp4",
+      "chunks": [
+        {
+          "startSec": 0,
+          "endSec": 2,
+          "prompt": "Follow the exact camera motion, shot cuts, framing, and trajectories from the provided 3D blockout video, transforming all simple proxy geometries into photorealistic 35mm film cinema: the red figure is an Italian father (~35yo) in a dark winter coat with a rolling suitcase; the cyan figure is an Italian mother (~33yo) in a winter coat; the pink figure is their 7-year-old blonde daughter; the purple figure is their smaller 4-year-old dark-haired son; the orange figure is a friendly young Italian rental agent in a clean #FF5C00 orange jacket; the green SUV is a real @hero_car Toyota Yaris Cross Hybrid matching the attached photo reference. Do not generate any on-screen text or subtitles. Inside Bari airport arrivals terminal at night under cold fluorescent lights: tired Italian family (father, mother, 7-year-old blonde girl, smaller dark-haired boy) waiting in a slow rental-desk queue beside a glowing red POS terminal alert."
+        },
+        {
+          "startSec": 2,
+          "endSec": 4,
+          "prompt": "Outside Bari airport arrivals sliding glass doors at blue hour: the glass doors slide wide open and the entire family of four walks smoothly outside together toward the smiling agent in orange jacket beside the Toyota Yaris Cross Hybrid."
+        },
+        {
+          "startSec": 4,
+          "endSec": 6,
+          "prompt": "Hard cut at 4.0s to a crisp close-up on the two hands: the agent's hand places the car keys smoothly into the father's hand with warm evening streetlamps and soft SUV bokeh behind, no credit card, no paperwork."
+        }
+      ],
+      "status": "final_ready",
+      "draftVideoUrl": null,
+      "draftVideoPath": null,
+      "finalVideoUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3MHUbPyu58kgPmfDvGSeBGZdgiA/hf_20261127_231928_9965bdd1-bda9-4c20-ab39-731749db06ee.mp4",
+      "finalVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\generations\\final\\chunk_01_gate_bari_final.mp4",
+      "estimatedCostCredits": 15.0,
+      "spentCostCredits": 15.0
+    },
+    {
+      "segmentId": "chunk_02_monopoli_casa",
+      "durationSec": 10,
+      "blockoutVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\blockouts\\chunk_02_monopoli_casa_10s.mp4",
+      "chunks": [
+        {
+          "startSec": 0,
+          "endSec": 4,
+          "prompt": "@hero_car Toyota Yaris Cross Hybrid glides through @monopoli_luminarie white stone alleys beneath glowing golden Apulian Christmas luminarie arches, warm reflections on wet stone."
+        },
+        {
+          "startSec": 4,
+          "endSec": 8,
+          "prompt": "Warm emotional embrace outside illuminated Monopoli stone doorway as @parents welcome @protagonist, @partner, 7-year-old blonde @kid_girl and smaller dark-haired @kid_boy home for Christmas."
+        },
+        {
+          "startSec": 8,
+          "endSec": 10,
+          "prompt": "Overhead close-up of open @hero_car trunk holding suitcase alongside wooden crate with Apulian olive oil tin, taralli and Christmas cartellate."
+        }
+      ],
+      "status": "blockout_ready",
+      "draftVideoUrl": null,
+      "draftVideoPath": null,
+      "finalVideoUrl": null,
+      "finalVideoPath": null,
+      "estimatedCostCredits": 0.0,
+      "spentCostCredits": 0.0
+    },
+    {
+      "segmentId": "chunk_03_porto_hero",
+      "durationSec": 10,
+      "blockoutVideoPath": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\blockouts\\chunk_03_porto_hero_10s.mp4",
+      "chunks": [
+        {
+          "startSec": 0,
+          "endSec": 6,
+          "prompt": "Low 3/4 cinematic hero orbit of @hero_car Toyota Yaris Cross Hybrid parked at @monopoli_porto_vecchio at blue hour with traditional blue gozzi boats and golden Christmas lights."
+        },
+        {
+          "startSec": 6,
+          "endSec": 10,
+          "prompt": "Gentle camera settle on @hero_car at @monopoli_porto_vecchio with soft golden bokeh lights in upper frame."
+        }
+      ],
+      "status": "blockout_ready",
+      "draftVideoUrl": null,
+      "draftVideoPath": null,
+      "finalVideoUrl": null,
+      "finalVideoPath": null,
+      "estimatedCostCredits": 0.0,
+      "spentCostCredits": 0.0
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov_hook",
+      "startSec": 0.1,
+      "durationSec": 2.4,
+      "kind": "hook_alert",
+      "headline": "SCENDI GIÙ A NATALE?",
+      "subline": "Blocco cauzione: 1.500€?!",
+      "accentColor": "#EF4444"
+    },
+    {
+      "id": "ov_gate",
+      "startSec": 2.6,
+      "durationSec": 3.4,
+      "kind": "location_tag",
+      "headline": "ZERO CODA AL DESK",
+      "subline": "Consegna diretta fuori dal gate",
+      "accentColor": "#FF5C00"
+    },
+    {
+      "id": "ov_zero",
+      "startSec": 6.0,
+      "durationSec": 4.0,
+      "kind": "benefit_pills",
+      "headline": "0€ CAUZIONE BLOCCATA",
+      "subline": "Nessuna carta di credito · Paghi al ritiro",
+      "accentColor": "#FF5C00"
+    },
+    {
+      "id": "ov_monopoli",
+      "startSec": 10.2,
+      "durationSec": 3.8,
+      "kind": "location_tag",
+      "headline": "LA TUA LIBERTÀ A CASA",
+      "subline": "Monopoli · Bari · Brindisi",
+      "accentColor": "#F4B961"
+    },
+    {
+      "id": "ov_yaris",
+      "startSec": 17.5,
+      "durationSec": 2.5,
+      "kind": "benefit_pills",
+      "headline": "Toyota Yaris Cross Hybrid",
+      "subline": "Full Kasko & Km Illimitati",
+      "accentColor": "#00E676"
+    },
+    {
+      "id": "ov_proof",
+      "startSec": 20.2,
+      "durationSec": 5.2,
+      "kind": "benefit_pills",
+      "headline": "0€ Cauzione · No Carta Credito",
+      "subline": "0€ Anticipo Online · ★★★★★ Recensioni Verificate",
+      "accentColor": "#FF5C00"
+    },
+    {
+      "id": "ov_cta",
+      "startSec": 25.5,
+      "durationSec": 4.5,
+      "kind": "cta_card",
+      "headline": "Bentornato giù. Fuori dal gate c'è già GO!RENT.",
+      "subline": "gorentgo.it · WhatsApp 340 184 9414",
+      "accentColor": "#FF5C00"
+    }
+  ],
+  "audioStems": null,
+  "totalCreditsSpent": 15.0,
+  "metadata": {}
+}

@@ -55,6 +55,7 @@ export const MainComposition: React.FC<MainCompositionProps> = ({ config }) => {
           style={{
             transform: `scale(${combinedScale})`,
             transformOrigin: 'center center',
+            translate: '-1.2px 2.1px'
           }}
         >
           <OffthreadVideo
@@ -118,6 +119,7 @@ export const MainComposition: React.FC<MainCompositionProps> = ({ config }) => {
         words={config.words}
         visible={captionsVisible}
         highlightKeywords={config.highlightKeywords ?? []}
+        accentColor={config.accentColor}
         position={activeScene?.captionPosition ?? 'center-low'}
       />
     </AbsoluteFill>

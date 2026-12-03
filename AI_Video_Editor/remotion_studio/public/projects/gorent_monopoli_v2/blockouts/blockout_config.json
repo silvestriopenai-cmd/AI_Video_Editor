@@ -1,0 +1,97 @@
+{
+  "fps": 24,
+  "width": 540,
+  "height": 960,
+  "total_frames": 384,
+  "blend_path": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\scene.blend",
+  "frames_prefix": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\frames\\frame_",
+  "shots": [
+    {
+      "id": "shot_01",
+      "start_frame": 0,
+      "end_frame": 96,
+      "duration_sec": 4,
+      "camera_move": "static",
+      "lens_mm": 35,
+      "location_tag": "@porto_vecchio",
+      "character_tags": [
+        "@protagonist"
+      ],
+      "product_tags": [
+        "@product"
+      ],
+      "action_description": "Moody cinema opener: driver holding a wrapped Christmas gift looks stressed after seeing a car rental block notice on his phone at dusk near the stone archway, warm streetlights behind",
+      "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+    },
+    {
+      "id": "shot_02",
+      "start_frame": 96,
+      "end_frame": 192,
+      "duration_sec": 4,
+      "camera_move": "drone_fly",
+      "lens_mm": 28,
+      "location_tag": "@porto_antico",
+      "character_tags": [],
+      "product_tags": [
+        "@product"
+      ],
+      "action_description": "Cinematic aerial drone sweep descending smoothly over Monopoli Porto Antico historic white walls and blue fishing boats with warm Christmas fairy lights glowing at golden twilight",
+      "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+    },
+    {
+      "id": "shot_03",
+      "start_frame": 192,
+      "end_frame": 288,
+      "duration_sec": 4,
+      "camera_move": "orbit",
+      "lens_mm": 35,
+      "location_tag": "@porta_vecchia",
+      "character_tags": [
+        "@protagonist"
+      ],
+      "product_tags": [
+        "@product"
+      ],
+      "action_description": "Low tracking cinema shot around a sleek dark metallic compact SUV cruising smoothly along Monopoli coastal bastion promenade, warm golden reflections shimmering on the car paint",
+      "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+    },
+    {
+      "id": "shot_04",
+      "start_frame": 288,
+      "end_frame": 384,
+      "duration_sec": 4,
+      "camera_move": "crane",
+      "lens_mm": 42,
+      "location_tag": "@porto_vecchio",
+      "character_tags": [
+        "@protagonist"
+      ],
+      "product_tags": [
+        "@product"
+      ],
+      "action_description": "Driver steps out smiling by Monopoli waterfront, catching the car keys effortlessly as camera cranes up over the glowing harbor at Christmas twilight",
+      "photo_style": "Cinematic anamorphic dusk, warm Christmas lights, filmic AgX contrast"
+    }
+  ],
+  "car_hex": "#00E676",
+  "char_hex": "#E63946",
+  "render_start": 0,
+  "render_end": 383,
+  "grayscale_snapshots": [
+    {
+      "tag": "@porto_vecchio",
+      "frame": 0,
+      "path": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\porto_vecchio_gray.png"
+    },
+    {
+      "tag": "@porto_antico",
+      "frame": 96,
+      "path": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\porto_antico_gray.png"
+    },
+    {
+      "tag": "@porta_vecchia",
+      "frame": 192,
+      "path": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_monopoli_v2\\blockouts\\porta_vecchia_gray.png"
+    }
+  ]
+}

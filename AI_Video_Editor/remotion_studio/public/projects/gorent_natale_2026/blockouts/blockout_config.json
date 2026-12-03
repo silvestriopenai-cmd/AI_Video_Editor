@@ -1,0 +1,9 @@
+{
+  "fps": 30,
+  "width": 540,
+  "height": 960,
+  "total_frames": 780,
+  "blend_path": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\blockouts\\scene.blend",
+  "frames_prefix": "C:\\Users\\amore\\Desktop\\VideoEditor\\AI_Video_Editor\\projects\\gorent_natale_2026\\blockouts\\frames\\frame_",
+  "do_render": true
+}

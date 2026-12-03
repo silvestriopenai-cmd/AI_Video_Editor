@@ -4,6 +4,7 @@ import { SceneB2 } from './SceneB2';
 import { SceneB3 } from './SceneB3';
 import { SceneB4 } from './SceneB4';
 import { SceneB5 } from './SceneB5';
+import { DoubtHandsBadges, HandFloatingBadges, Hands360Badge, SoftwaRentGridScene } from './SoftwaRentGridScenes';
 
 /**
  * Registry of modular scene components.
@@ -16,4 +17,8 @@ export const SCENE_REGISTRY: Record<string, React.FC<any>> = {
   SceneB3,
   SceneB4,
   SceneB5,
+  SoftwaRentGridScene,
+  HandFloatingBadges,
+  DoubtHandsBadges,
+  Hands360Badge,
 };

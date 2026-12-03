@@ -25,6 +25,7 @@ export interface ProjectConfig {
   height: number;
   durationInSeconds: number;
   aRollSrc?: string;       // Path relative to remotion_studio/public/ (e.g. "project_01/a_roll_clean.mp4")
+  accentColor?: string;    // Optional override for caption keyword highlight color
   highlightKeywords?: string[];
   words: WordTimestamp[];
   scenes: SceneConfig[];

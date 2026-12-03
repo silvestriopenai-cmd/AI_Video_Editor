@@ -13,6 +13,30 @@ import {
   MagiCommercialComposition,
 } from './scenes/magi/MagiCommercialComposition';
 import { TukuTakaComposition, TUKU_TOTAL_FRAMES } from './scenes/TukuTakaComposition';
+import {
+  SOFTWARENT_0214_FRAMES,
+  SoftwaRent0214Composition,
+} from './scenes/SoftwaRent0214Composition';
+import {
+  SOFTWARENT_TESTIMONIANZA1_FRAMES,
+  SoftwaRentTestimonianza1,
+} from './scenes/SoftwaRentTestimonianza1';
+import {
+  SOFTWARENT_TESTIMONIANZA2_FRAMES,
+  SoftwaRentTestimonianza2,
+} from './scenes/SoftwaRentTestimonianza2';
+import {
+  SOFTWARENT_THREE3D_FRAMES,
+  SoftwaRentThree3D,
+} from './scenes/SoftwaRentThree3D';
+import {
+  SOFTWARENT_0214_THREE_TEST_FRAMES,
+  SoftwaRent0214ThreeTest,
+} from './scenes/SoftwaRent0214ThreeTest';
+import {
+  SOFTWARENT_0214_CAPITAL_FRAMES,
+  SoftwaRent0214Capital,
+} from './scenes/SoftwaRent0214Capital';
 
 export const RemotionRoot: React.FC = () => {
   const durationInFrames = Math.max(
@@ -71,6 +95,55 @@ export const RemotionRoot: React.FC = () => {
         id="GorentSpotBozza"
         component={GorentComposition}
         durationInFrames={290}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SoftwaRent0214"
+        component={SoftwaRent0214Composition}
+        durationInFrames={SOFTWARENT_0214_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ hasVideo: true }}
+      />
+      <Composition
+        id="SoftwaRentTestimonianza1"
+        component={SoftwaRentTestimonianza1}
+        durationInFrames={SOFTWARENT_TESTIMONIANZA1_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SoftwaRentTestimonianza2"
+        component={SoftwaRentTestimonianza2}
+        durationInFrames={SOFTWARENT_TESTIMONIANZA2_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SoftwaRentThree3D"
+        component={SoftwaRentThree3D}
+        durationInFrames={SOFTWARENT_THREE3D_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SoftwaRent0214ThreeTest"
+        component={SoftwaRent0214ThreeTest}
+        durationInFrames={SOFTWARENT_0214_THREE_TEST_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SoftwaRent0214Capital"
+        component={SoftwaRent0214Capital}
+        durationInFrames={SOFTWARENT_0214_CAPITAL_FRAMES}
         fps={30}
         width={1080}
         height={1920}
